@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: |
-          pip install pandas numpy matplotlib seaborn scipy Pillow
+          pip install pandas numpy matplotlib==3.10.6 seaborn scipy Pillow
           python scripts/render_gallery.py
       - uses: actions/upload-artifact@v4
         with:
