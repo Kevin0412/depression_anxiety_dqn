@@ -6,6 +6,15 @@
 
 本研究成功架设了认知心理学与人工智能的桥梁，不仅验证了"自信学习扭曲"机制的计算可行性，还展示了利用计算模型探索精神病理现象的新范式，为理解与干预元认知偏差提供了新的视角和方法。
 
+## Automatic rendering / 自动渲染
+
+[![Render gallery](https://github.com/Kevin0412/depression_anxiety_dqn/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/depression_anxiety_dqn/actions/workflows/render-gallery.yml)
+
+![Generated preview](docs/generated/preview.webp)
+
+Plots regenerated from the checked-in experiment CSVs by the original analyze_data.py. These labels refer to simulated RL agent conditions, not human clinical findings.
+
+[Download workflow artifacts](https://github.com/Kevin0412/depression_anxiety_dqn/actions).
 
 ## 项目说明
 
@@ -55,13 +64,3 @@ python analyze_data.py
 - 当前脚本未实现丰富的命令行参数或日志功能；如需添加参数、日志或 CPU 支持，请在对应脚本中修改实现。
 - 若需示例配置或更详细的参数说明，请提供脚本头部的 usage 信息或希望的参数列表，以便扩展 README。
 - 使用 conda 时，如遇 CUDA/库版本冲突，请按框架文档安装匹配的 cudatoolkit 或通过官方 conda 通道安装相应包。
-
-## Automatic rendering / 自动渲染
-
-[![Render gallery](https://github.com/Kevin0412/depression_anxiety_dqn/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/depression_anxiety_dqn/actions/workflows/render-gallery.yml)
-
-![Generated preview](docs/generated/preview.webp)
-
-Plots regenerated from the checked-in experiment CSVs by the original analyze_data.py. These labels refer to simulated RL agent conditions, not human clinical findings.
-
-[Download workflow artifacts](https://github.com/Kevin0412/depression_anxiety_dqn/actions).
